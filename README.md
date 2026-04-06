@@ -32,7 +32,7 @@ AI-Art-GAN/
 Input → AI Model → Artistic Output
 ⚙️ Installation
 1️⃣ Clone Repository
-git clone https://github.com/your-username/AI-Art-GAN.git
+git clone https://github.com/Swayam29082004/AI-Art-GAN
 cd AI-Art-GAN
 2️⃣ Install Dependencies
 pip install -r requirements.txt
@@ -70,18 +70,6 @@ Total Loss = GAN Loss + 10 × Cycle Loss
 ⚠️ Common Errors
 ❌ test.jpg not found
 
-✔ Fix:
-
-Place image in same folder
-OR use full path
-❌ torch error
-
-✔ Fix:
-
-Use Python 3 (not Python 2.7)
-🚀 Future Improvements
-Web UI (React / Streamlit)
-Better dataset training
 Multiple styles
 👨‍💻 Author
 
